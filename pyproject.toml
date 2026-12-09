@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nsp-dir-fts"
+version = "1.1.0"
+description = "Fast read-only SQLite FTS5 multi-drive project & directory cataloger with safe query quoting, credential scrubbing, and pure-filesystem Git probing."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Andrew White Jr. / NorthStar Prime" }]
+
+[project.scripts]
+dir-fts = "nsp_dir_fts.catalog:main"
