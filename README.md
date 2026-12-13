@@ -17,3 +17,11 @@ python -m nsp_dir_fts.catalog search "feature/x-1" --db catalog.db
 ```
 
 *Built by [NorthStar Prime](https://northstarprime.net/software/) · MIT License · AI-assisted engineering; automated test suite verified on Windows.*
+
+## Quick Install on Windows via Scoop
+
+```powershell
+scoop bucket add northstarprime https://github.com/andrewwhitecog-tech/scoop-northstarprime
+scoop install nsp-dir-fts
+dir-fts --help
+```
